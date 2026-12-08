@@ -1,0 +1,50 @@
+[
+  {
+    "timestamp": "2026-11-19T09:04:15Z",
+    "user": "david.okafor@acme-corp.example",
+    "source_ip": "198.51.100.42",
+    "country": "GB",
+    "auth_result": "success",
+    "mfa_status": null,
+    "protocol_or_app": "IMAP",
+    "event_type": "interactive",
+    "device_or_user_agent": "Thunderbird/115.4.1",
+    "is_known_device": false
+  },
+  {
+    "timestamp": "2026-11-19T09:12:40Z",
+    "user": "david.okafor@acme-corp.example",
+    "source_ip": "198.51.100.42",
+    "country": "GB",
+    "auth_result": null,
+    "mfa_status": null,
+    "protocol_or_app": "SMTP",
+    "event_type": "interactive",
+    "device_or_user_agent": "Python-imaplib/3.11",
+    "is_known_device": false
+  },
+  {
+    "timestamp": "2026-11-19T09:27:55Z",
+    "user": "david.okafor@acme-corp.example",
+    "source_ip": "185.220.101.19",
+    "country": "RO",
+    "auth_result": "success",
+    "mfa_status": null,
+    "protocol_or_app": "IMAP",
+    "event_type": "interactive",
+    "device_or_user_agent": "curl/8.4.0",
+    "is_known_device": false
+  },
+  {
+    "timestamp": "2026-11-19T10:02:11Z",
+    "user": "david.okafor@acme-corp.example",
+    "source_ip": "192.0.2.30",
+    "country": "US",
+    "auth_result": "success",
+    "mfa_status": "approved",
+    "protocol_or_app": "OIDC / Okta Dashboard",
+    "event_type": "interactive",
+    "device_or_user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/130.0.0.0",
+    "is_known_device": true
+  }
+]

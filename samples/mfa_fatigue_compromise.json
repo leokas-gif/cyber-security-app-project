@@ -1,0 +1,87 @@
+[
+  {
+    "timestamp": "2026-11-19T03:11:05Z",
+    "user": "marcus.chen@acme-corp.example",
+    "source_ip": "73.162.40.11",
+    "country": "US",
+    "asn_type": "residential_isp",
+    "auth_result": "success",
+    "mfa_status": "approved",
+    "protocol_or_app": "OIDC / Slack Enterprise",
+    "event_type": "interactive",
+    "device_or_user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5) Chrome/130.0.0.0",
+    "is_known_device": true
+  },
+  {
+    "timestamp": "2026-11-19T03:14:12Z",
+    "user": "marcus.chen@acme-corp.example",
+    "source_ip": "45.133.1.88",
+    "country": "NL",
+    "auth_result": "failure",
+    "mfa_status": "denied",
+    "protocol_or_app": "SAML2 / Microsoft 365",
+    "event_type": "interactive",
+    "device_or_user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/128.0.0.0",
+    "is_known_device": false
+  },
+  {
+    "timestamp": "2026-11-19T03:14:49Z",
+    "user": "marcus.chen@acme-corp.example",
+    "source_ip": "45.133.1.88",
+    "country": "NL",
+    "auth_result": "failure",
+    "mfa_status": "denied",
+    "protocol_or_app": "SAML2 / Microsoft 365",
+    "event_type": "interactive",
+    "device_or_user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/128.0.0.0",
+    "is_known_device": false
+  },
+  {
+    "timestamp": "2026-11-19T03:15:31Z",
+    "user": "marcus.chen@acme-corp.example",
+    "source_ip": "45.133.1.88",
+    "country": "NL",
+    "auth_result": "failure",
+    "mfa_status": "denied",
+    "protocol_or_app": "SAML2 / Microsoft 365",
+    "event_type": "interactive",
+    "device_or_user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/128.0.0.0",
+    "is_known_device": false
+  },
+  {
+    "timestamp": "2026-11-19T03:16:18Z",
+    "user": "marcus.chen@acme-corp.example",
+    "source_ip": "45.133.1.88",
+    "country": "NL",
+    "auth_result": "failure",
+    "mfa_status": "timeout",
+    "protocol_or_app": "SAML2 / Microsoft 365",
+    "event_type": "interactive",
+    "device_or_user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/128.0.0.0",
+    "is_known_device": false
+  },
+  {
+    "timestamp": "2026-11-19T03:17:09Z",
+    "user": "marcus.chen@acme-corp.example",
+    "source_ip": "45.133.1.88",
+    "country": "NL",
+    "auth_result": "failure",
+    "mfa_status": "denied",
+    "protocol_or_app": "SAML2 / Microsoft 365",
+    "event_type": "interactive",
+    "device_or_user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/128.0.0.0",
+    "is_known_device": false
+  },
+  {
+    "timestamp": "2026-11-19T03:18:42Z",
+    "user": "marcus.chen@acme-corp.example",
+    "source_ip": "45.133.1.88",
+    "country": "NL",
+    "auth_result": "success",
+    "mfa_status": "approved",
+    "protocol_or_app": "SAML2 / Microsoft 365",
+    "event_type": "interactive",
+    "device_or_user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/128.0.0.0",
+    "is_known_device": false
+  }
+]

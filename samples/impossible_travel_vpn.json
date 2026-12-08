@@ -1,0 +1,50 @@
+[
+  {
+    "timestamp": "2026-11-18T14:10:00Z",
+    "user": "elena.vance@acme-corp.example",
+    "source_ip": "192.0.2.15",
+    "country": "US",
+    "auth_result": "success",
+    "mfa_status": "approved",
+    "protocol_or_app": "OIDC / Okta Dashboard",
+    "event_type": "interactive",
+    "device_or_user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) AppleWebKit/605.1.15 Safari/17.6",
+    "is_known_device": true
+  },
+  {
+    "timestamp": "2026-11-18T14:18:22Z",
+    "user": "elena.vance@acme-corp.example",
+    "source_ip": "192.0.2.15",
+    "country": "US",
+    "auth_result": "success",
+    "mfa_status": "not_required",
+    "protocol_or_app": "OAuth2 / Google Workspace",
+    "event_type": "token_refresh",
+    "device_or_user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) AppleWebKit/605.1.15 Safari/17.6",
+    "is_known_device": true
+  },
+  {
+    "timestamp": "2026-11-18T14:38:11Z",
+    "user": "elena.vance@acme-corp.example",
+    "source_ip": "172.224.226.44",
+    "country": "DE",
+    "auth_result": "success",
+    "mfa_status": "approved",
+    "protocol_or_app": "OIDC / Figma Enterprise",
+    "event_type": "interactive",
+    "device_or_user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) AppleWebKit/605.1.15 Safari/17.6",
+    "is_known_device": true
+  },
+  {
+    "timestamp": "2026-11-18T14:52:04Z",
+    "user": "elena.vance@acme-corp.example",
+    "source_ip": "198.51.100.14",
+    "country": "US",
+    "auth_result": "success",
+    "mfa_status": "approved",
+    "protocol_or_app": "SAML2 / Jira Cloud",
+    "event_type": "interactive",
+    "device_or_user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) AppleWebKit/605.1.15 Safari/17.6",
+    "is_known_device": true
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "name": "AuthGuard Triage — Sign-In & Access Log Threat Assessment",
+  "description": "Cybersecurity analyst triage workbench that deterministically normalizes exported authentication logs, surfaces blind spots, and evaluates activity against an escalation playbook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

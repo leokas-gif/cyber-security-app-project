@@ -1,0 +1,67 @@
+{
+  "cidrs": [
+    {
+      "cidr": "192.0.2.0/24",
+      "classification": "corporate_office",
+      "label": "Acme Corp HQ Egress (San Francisco)",
+      "risk_level": "trusted"
+    },
+    {
+      "cidr": "198.51.100.0/24",
+      "classification": "corporate_vpn",
+      "label": "Acme GlobalProtect Corporate VPN",
+      "risk_level": "trusted"
+    },
+    {
+      "cidr": "203.0.113.0/24",
+      "classification": "corporate_vpn",
+      "label": "Acme EU Split-Tunnel VPN Gateway",
+      "risk_level": "trusted"
+    },
+    {
+      "cidr": "172.224.226.0/24",
+      "classification": "privacy_relay",
+      "label": "Apple iCloud Private Relay Egress",
+      "risk_level": "neutral_relay"
+    },
+    {
+      "cidr": "104.28.0.0/16",
+      "classification": "privacy_relay",
+      "label": "Cloudflare WARP / Edge Relay",
+      "risk_level": "neutral_relay"
+    },
+    {
+      "cidr": "45.133.1.0/24",
+      "classification": "hosting",
+      "label": "Bulletproof / Unmanaged VPS Hosting Range",
+      "risk_level": "risky"
+    },
+    {
+      "cidr": "185.220.101.0/24",
+      "classification": "tor_exit",
+      "label": "Known Tor Exit Relay Block",
+      "risk_level": "risky"
+    },
+    {
+      "cidr": "91.199.212.0/24",
+      "classification": "hosting",
+      "label": "Offshore Cloud Hosting ASN",
+      "risk_level": "risky"
+    }
+  ],
+  "ips": {
+    "73.162.40.11": {
+      "classification": "residential_isp",
+      "label": "Comcast Residential Broadband (US)",
+      "risk_level": "normal"
+    },
+    "84.115.20.9": {
+      "classification": "residential_isp",
+      "label": "Magenta Telekom Residential (AT)",
+      "risk_level": "normal"
+    }
+  },
+  "risky_asn_types": ["hosting", "vps", "tor_exit", "bulletproof_hosting", "anonymizer_proxy"],
+  "trusted_asn_types": ["corporate_office", "corporate_vpn"],
+  "neutral_relay_asn_types": ["privacy_relay"]
+}
